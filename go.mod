@@ -1,6 +1,6 @@
 module github.com/candlerb/vault-ssh-agent-login
 
-go 1.17
+go 1.27.5
 
 require (
 	github.com/hashicorp/vault/api v1.3.1
